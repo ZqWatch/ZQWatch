@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Data
+*.xlsx
+
+# Local config/Agent files
+.accio/
+process_data.py
+process_data_v2.py
+rebuild_index.py
+update_index.py
+gen_html.py
+group_brands.py
+excel_text.txt
+1/
